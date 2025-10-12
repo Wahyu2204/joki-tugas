@@ -1,0 +1,65 @@
+.animateWrite {
+  stroke-dasharray: 80;
+  stroke-dashoffset: 80;
+  animation: writeLine 1.3s linear infinite;
+}
+
+.animateWrite:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.animateWrite:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes writeLine {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animateSend {
+  stroke-dasharray: 40;
+  stroke-dashoffset: 40;
+  animation: sendArrow 0.9s 1s linear infinite;
+}
+
+@keyframes sendArrow {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animateScaleIn {
+  transform: scale(0);
+  animation: scaleIn 1s forwards linear infinite;
+}
+
+@keyframes scaleIn {
+  to {
+    transform: scale(1);
+  }
+}
+
+.animateCheckmark {
+  stroke-dasharray: 40;
+  stroke-dashoffset: 40;
+  animation: checkmark 1s linear infinite;
+}
+
+@keyframes checkmark {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animateDownload {
+  stroke-dasharray: 60;
+  stroke-dashoffset: 60;
+  animation: downloadArrow 1s linear infinite;
+}
+
+@keyframes downloadArrow {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
